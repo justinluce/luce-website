@@ -12,10 +12,10 @@ import { usePageMeta } from '../shared/hooks/usePageMeta';
 
 const projects = [
     { id: 'misc', label: 'Misc', Details: MiscDetails },
+    { id: 'notesApp', label: 'Notes App', Details: NotesAppDetails },
     { id: 'feverDream', label: 'Fever Dream', Details: FeverDreamDetails },
     { id: 'website', label: 'Website', Details: WebsiteDetails },
-    { id: 'anti-resume', label: 'Anti-Resume', Details: AntiResumeDetails },
-    { id: 'notesApp', label: 'Notes App', Details: NotesAppDetails }
+    { id: 'anti-resume', label: 'Anti-Resume', Details: AntiResumeDetails }
 ];
 
 export const Projects = () => {

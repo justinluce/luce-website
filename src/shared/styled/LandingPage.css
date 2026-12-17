@@ -143,7 +143,7 @@ body {
     grid-column: 3;
     display: flex;
     flex-direction: row;
-    gap: 20px;
+    gap: 6px;
     justify-content: center;
     align-items: center;
     justify-self: start;
@@ -154,9 +154,14 @@ body {
     flex-direction: column;
 }
 
-#github-logo img, #resume-img, #resume {
+#github-logo img, #linkedin-logo img, #email-logo img, #resume-img, #resume {
+    display: block;
     height: 2em;
     width: 2em;
+}
+
+#email-logo img {
+    height: auto;
 }
 
 #about-paragraph {

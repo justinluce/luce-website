@@ -89,14 +89,33 @@ export const LandingPage = () =>  {
                                 src="/images/github-mark-white.png"
                             />
                         </a>
+                        <a href='https://www.linkedin.com/in/justinlucedev' target='_blank' rel='noopener noreferrer' className='bubble-hover' id='linkedin-logo'>
+                            <img
+                                title="Justin Luce's LinkedIn"
+                                alt="Justin Luce's LinkedIn"
+                                src="/images/linkedin-white.svg"
+                            />
+                        </a>
+                        <a href='mailto:justinlucedev@gmail.com' className='bubble-hover' id='email-logo'>
+                            <img
+                                title="justinlucedev@gmail.com"
+                                alt="Email justinlucedev@gmail.com"
+                                src="/images/email-white.svg"
+                            />
+                        </a>
                     </div>
                 </div>
                 <div id='about-paragraph' ref={pRef}>
                     <Headshot />
                     <p>
                         Hello! I'm Justin Luce. I am currently a software developer for Hotlines Inc.
-                        As a hobbyist game dev, I have created multiple video games using Unity, Godot, and Gamemaker Studio. 
+                        As a hobbyist game dev, I have created multiple video games using Unity, Godot, and Gamemaker Studio.
                         I primarily specialize in JavaScript/TypeScript, PHP, Python, and C#/.NET.
+                    </p>
+                    <p>
+                        At Hotlines, I build and maintain web applications for the auto recycling industry.
+                        Before that, I was the director of Midland University's Code Academy, where I designed
+                        the full-stack curriculum and mentored over 30 students.
                     </p>
                     <p>
                         This is my website, where you can find a collection of things I've made.

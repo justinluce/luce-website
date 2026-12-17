@@ -50,6 +50,14 @@ html, body {
   border-radius: 25%;
 }
 
+#linkedin-logo.bubble-hover:hover {
+  border-radius: 3px;
+}
+
+#email-logo.bubble-hover:hover {
+  border-radius: 5px;
+}
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
