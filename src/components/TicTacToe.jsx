@@ -182,7 +182,7 @@ export const TicTacToe = () => {
         <div id='main-container'>
             <h1 className='pageTitle pageTitleCompact'>Tic-Tac-Toe</h1>
             <p>
-                A Tic-Tac-Toe game I made to teach my students about the Minimax aglorithm, explained below.
+                A Tic-Tac-Toe game I made to teach my students about the Minimax algorithm, explained below.
             </p>
             <p id='result'>{result}</p>
             <div id='container'>

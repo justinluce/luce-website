@@ -23,6 +23,7 @@ import { Sidebar } from './shared/components/Sidebar';
 import { TicTacToe } from './components/TicTacToe';
 import { Writing } from './components/Writing';
 import { BeyondTheRealm } from './components/BeyondTheRealm';
+import { NotFound } from './components/NotFound';
 
 function App() {
 
@@ -59,7 +60,7 @@ function MainLayout() {
           <Route path='/chessSingle' element={<ChessSingle />} />
           {/* <Route path='/chessMulti' element={<ChessMulti />} /> */}
           <Route path='/penny' element={<PennyBot />} />
-          {/* <Route path='*' element={<Navigate to='home' />} /> */}
+          <Route path='*' element={<NotFound />} />
           <Route path='/tic-tac-toe' element={<TicTacToe />} />
           <Route path='/writing' element={<Writing />} />
           <Route path='/writing/beyond-the-realm' element={<BeyondTheRealm />} />

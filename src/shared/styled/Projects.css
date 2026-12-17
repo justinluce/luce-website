@@ -243,7 +243,8 @@
     margin-bottom: 10px;
 }
 
-.blueLink:link, .blueLink:visited {
+.blueLink:link, .blueLink:visited,
+.projectDetails a:link, .projectDetails a:visited {
     color: rgb(120, 224, 224);
 }
 
