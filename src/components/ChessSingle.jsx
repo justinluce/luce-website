@@ -282,7 +282,11 @@ export const ChessSingle = () => {
                 const element = document.querySelector(`[data-position="${item.currentPosition}"]`);
                 if (element) {
                     const rect = element.getBoundingClientRect();
-                    setPromotionPosition({ top: rect.top - 50, left: rect.left });
+                    // Keep the popup (about 185px wide) on screen
+                    setPromotionPosition({
+                        top: Math.max(rect.top - 50, 0),
+                        left: Math.min(rect.left, window.innerWidth - 200)
+                    });
                 }
             }
         });
@@ -447,10 +451,10 @@ export const ChessSingle = () => {
             </div>
             {showPromotion && (
                 <div className='promotion' style={{ top: promotionPosition.top, left: promotionPosition.left }}>
-                    <img onClick={() => promotePawn("Queen")} src={ require(`../ChessPieces/${promotionColor}Queen.png`) } />
-                    <img onClick={() => promotePawn("Rook1")} src={ require(`../ChessPieces/${promotionColor}Rook1.png`) } />
-                    <img onClick={() => promotePawn("Bishop1")} src={ require(`../ChessPieces/${promotionColor}Bishop1.png`) } />
-                    <img onClick={() => promotePawn("Knight1")} src={ require(`../ChessPieces/${promotionColor}Knight1.png`) } />
+                    <img onClick={() => promotePawn("Queen")} src={getImagePath(`${promotionColor}Queen`)} />
+                    <img onClick={() => promotePawn("Rook1")} src={getImagePath(`${promotionColor}Rook1`)} />
+                    <img onClick={() => promotePawn("Bishop1")} src={getImagePath(`${promotionColor}Bishop1`)} />
+                    <img onClick={() => promotePawn("Knight1")} src={getImagePath(`${promotionColor}Knight1`)} />
                 </div>
             )}
         </div>

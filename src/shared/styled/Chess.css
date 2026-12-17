@@ -1,14 +1,13 @@
 .chessPieces {
-    position: absolute;
     flex-wrap: wrap;
     display: flex;
-    width: 40%;
-    height: 80%;
+    width: 100%;
+    height: 100%;
 }
 
 .chessPieces > div > img {
-    width: 3vw;
-    height: 9vh;
+    width: 60%;
+    height: 90%;
 }
 
 .piece {
@@ -21,8 +20,8 @@
 
 .boardContainer {
     background-color: burlywood;
-    width: 40vw;
-    height: 80vh;
+    width: min(80vh, 85vw);
+    height: min(80vh, 85vw);
     margin-left: auto;
     margin-right: auto;
     display: flex;
@@ -39,17 +38,21 @@
     align-items: center;
 }
 
-.promotion {
+/* .mainContainer is needed to override the sizes set in ChessChoice.css */
+.mainContainer > .promotion {
+    width: max-content;
+    height: auto;
+    margin: 0;
     position: absolute;
     border: 1px solid black;
     background-color: white;
     z-index: 1000;
     display: flex;
     flex-direction: row;
-    transform: scale(.7, .7);
 }
 
 .promotion img {
+    height: 60px;
     padding: 10px;
     cursor: pointer;
     border: 1px solid black;
