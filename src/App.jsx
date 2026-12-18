@@ -25,6 +25,8 @@ import { Writing } from './components/Writing';
 import { BeyondTheRealm } from './components/BeyondTheRealm';
 import { NotFound } from './components/NotFound';
 import { FleetMonitorCaseStudy } from './components/projects/FleetMonitorCaseStudy';
+import { PartsHotlinesCaseStudy } from './components/projects/PartsHotlinesCaseStudy';
+import { BidEngineCaseStudy } from './components/projects/BidEngineCaseStudy';
 
 function App() {
 
@@ -53,6 +55,8 @@ function MainLayout() {
           <Route path='/' element={<LandingPage />} />
           <Route path='/projects' element={<Projects />} />
           <Route path='/projects/fleet-monitor' element={<FleetMonitorCaseStudy />} />
+          <Route path='/projects/partshotlines' element={<PartsHotlinesCaseStudy />} />
+          <Route path='/projects/autovalueai' element={<BidEngineCaseStudy />} />
           <Route path='/music' element={<Music />} />
           <Route path='/chatroom' element={<Chatroom />} />
           <Route path='/antiresume' element={<AntiResume />} />

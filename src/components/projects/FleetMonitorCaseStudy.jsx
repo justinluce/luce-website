@@ -1,8 +1,6 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { usePageMeta } from '../../shared/hooks/usePageMeta';
-import '../../shared/styled/Projects.css';
-import '../../shared/styled/CaseStudy.css';
+import { CaseStudyHeader, StatGrid } from './CaseStudyHeader';
 
 const stats = [
     { value: '11,640 → 2,022', label: 'raw chat alerts collapsed into distinct events' },
@@ -40,26 +38,17 @@ export const FleetMonitorCaseStudy = () => {
 
     return (
         <div className='mainProjectContainer caseStudy'>
-            <Link to='/projects' className='caseStudyBack'>← All projects</Link>
-
-            <header className='caseStudyHeader'>
-                <p className='caseStudyEyebrow'>Case study · Hotlines Inc · 2026</p>
-                <h1 className='caseStudyTitle'>Fleet Monitoring &amp; Security Platform</h1>
-                <p className='caseStudyLede'>
-                    One place to see whether anything across ~30 servers and 35 websites is down, under attack or
-                    needs patching, built to replace a chat room full of repeated alerts.
-                </p>
-                <dl className='caseStudyMeta'>
-                    <div><dt>Role</dt><dd>Sole designer and developer</dd></div>
-                    <div><dt>Timeline</dt><dd>In production in 2 weeks, extended over the next 5</dd></div>
-                    <div><dt>Stack</dt><dd>Python, PHP, Twig, PostgreSQL, Bash, systemd, Google Cloud</dd></div>
-                </dl>
-            </header>
-
-            <p className='caseStudyNote'>
-                This is an internal company tool, so there are no screenshots, code, host names or customer data here.
-                The numbers are totals from the production database.
-            </p>
+            <CaseStudyHeader
+                eyebrow='Case study · Hotlines Inc · 2026'
+                title='Fleet Monitoring & Security Platform'
+                lede='One place to see whether anything across ~30 servers and 35 websites is down, under attack or needs patching, built to replace a chat room full of repeated alerts.'
+                meta={[
+                    ['Role', 'Sole designer and developer'],
+                    ['Timeline', 'In production in 2 weeks, extended over the next 5'],
+                    ['Stack', 'Python, PHP, Twig, PostgreSQL, Bash, systemd, Google Cloud']
+                ]}
+                note='This is an internal company tool, so there are no screenshots, code, host names or customer data here. The numbers are totals from the production database.'
+            />
 
             <section className='projectDetails caseStudySection'>
                 <h2>The problem</h2>
@@ -149,14 +138,7 @@ export const FleetMonitorCaseStudy = () => {
 
             <section className='projectDetails caseStudySection'>
                 <h2>Results</h2>
-                <div className='caseStudyStats'>
-                    {stats.map((s) => (
-                        <div key={s.label} className='caseStudyStat'>
-                            <span className='caseStudyStatValue'>{s.value}</span>
-                            <span className='caseStudyStatLabel'>{s.label}</span>
-                        </div>
-                    ))}
-                </div>
+                <StatGrid stats={stats} />
                 <ul className='projectDetailsList'>
                     <li>3,098 findings tracked from first sighting to cleared, from outages to drift and patching</li>
                     <li>Gave the team one triage view in place of a scroll-back through chat history</li>
@@ -172,18 +154,17 @@ export const FleetMonitorCaseStudy = () => {
                             <li>A six-site outage, flagged within a minute</li>
                             <li>A public site whose search had been broken for six days while its home page still answered normally</li>
                             <li>A server with no backup of any kind, covered within three days</li>
-                            <li>A gap in its own coverage: a newer style of cloud firewall rule wasn't being watched, so a rule opening a server to the whole internet went unflagged until coverage was added</li>
+                            <li>A gap in its own coverage: a newer style of cloud firewall rule wasn't being watched until I found and added it</li>
                             <li>A database-lag alert that fired most afternoons, retuned on two weeks of samples so it would have fired zero times in them</li>
                         </ul>
                     </article>
                     <article>
                         <h3>Security</h3>
                         <ul className='caseStudyCatchList'>
-                            <li>A public web server serving a config backup that held database credentials, removed and blocked the same day</li>
-                            <li>A scripts directory served publicly on another server, blocked about 10 minutes after the alert</li>
-                            <li>10 unused cloud service-account keys with broad permissions, all disabled</li>
-                            <li>Repeated password guessing on a site's admin page, which led to that page being limited to office addresses</li>
-                            <li>Patches it flagged: a critical fix to the company's code host, and a browser with known-exploited vulnerabilities, upgraded on 3 of the 5 hosts that had it</li>
+                            <li>Files on public web servers that should never have been served, each blocked within the day</li>
+                            <li>Unused cloud credentials with broad permissions, all disabled</li>
+                            <li>Password-guessing campaigns, which led to tighter access rules on the pages they targeted</li>
+                            <li>Critical patches, including fixes for vulnerabilities known to be exploited in the wild</li>
                         </ul>
                     </article>
                 </div>

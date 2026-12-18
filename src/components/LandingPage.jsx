@@ -113,7 +113,12 @@ export const LandingPage = () =>  {
                         I primarily specialize in JavaScript/TypeScript, PHP, Python, and C#/.NET.
                     </p>
                     <p>
-                        At Hotlines, I build and maintain web applications for the auto recycling industry.
+                        At Hotlines, I build software for the auto recycling industry. I was the primary developer
+                        of <Link className='blueLink' to='/projects/autovalueai'>AutoValueAI</Link> in its first
+                        year, a platform salvage yards have used to price 30,000+ auction vehicles before buying
+                        them. I also built the company's <Link className='blueLink' to='/projects/fleet-monitor'>server
+                        monitoring and security platform</Link> and <Link className='blueLink' to='/projects/partshotlines'>rebuilt
+                        PartsHotlines.com</Link>, its decade-old parts marketplace.
                         Before that, I was the director of Midland University's Code Academy, where I designed
                         the full-stack curriculum and mentored over 30 students.
                     </p>

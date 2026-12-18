@@ -149,6 +149,10 @@
     background: rgba(255, 255, 255, 0.04);
 }
 
+.caseStudyDecisions.caseStudyGrid2 {
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+}
+
 .caseStudyDecisions p {
     font-size: 0.98rem;
     color: rgba(255, 255, 255, 0.8);
@@ -167,6 +171,10 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 14px;
+}
+
+.caseStudyStats.caseStudyStats4 {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
 }
 
 .caseStudyStat {
