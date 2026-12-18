@@ -7,11 +7,13 @@ import '../shared/styled/Projects.css';
 import { MiscDetails } from './projects/MiscDetails';
 import { AntiResumeDetails } from './projects/AntiResumeDetails';
 import { NotesAppDetails } from './projects/NotesAppDetails';
+import { FleetMonitorDetails } from './projects/FleetMonitorDetails';
 import { SmartImage } from '../shared/components/SmartImage';
 import { usePageMeta } from '../shared/hooks/usePageMeta';
 
 const projects = [
     { id: 'misc', label: 'Misc', Details: MiscDetails },
+    { id: 'monitoring', label: 'Fleet Monitor', Details: FleetMonitorDetails },
     { id: 'notesApp', label: 'Notes App', Details: NotesAppDetails },
     { id: 'feverDream', label: 'Fever Dream', Details: FeverDreamDetails },
     { id: 'website', label: 'Website', Details: WebsiteDetails },
