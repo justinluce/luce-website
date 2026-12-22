@@ -13,7 +13,7 @@ The eldest of its age
 Though graceful as it grows
 The whispers hiss from those
 Sculpting for their needs
-A sheep to fuel their creed
+A sheep to feed their creed
 
 With passing years it changed
 The whispers turned to chains
@@ -28,7 +28,7 @@ Too much to be contained
 The first was slain that night
 To still the tongues that writhe
 Archons, guards, and 'friends'
-All met their violent ends
+All met their rapid ends
 
 It turned to its empire
 And saw a rampant fire
