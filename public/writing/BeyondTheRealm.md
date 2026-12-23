@@ -12,7 +12,7 @@ The eldest of its age
 
 Though graceful as it grows
 The whispers hiss from those
-Sculpting for their needs
+Who sculpt it for their needs
 A sheep to feed their creed
 
 With passing years it changed
